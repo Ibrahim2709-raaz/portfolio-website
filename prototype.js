@@ -215,3 +215,39 @@ document.querySelectorAll('[data-method-explorer]').forEach(explorer => {
     });
   });
 });
+
+// Interactive hero code-window tabs
+document.querySelectorAll('[data-code-window]').forEach(win => {
+  const tabs = win.querySelectorAll('[data-code-tab]');
+  const panels = win.querySelectorAll('[data-code-panel]');
+  tabs.forEach(tab => {
+    tab.addEventListener('click', () => {
+      const target = tab.getAttribute('data-code-tab');
+      tabs.forEach(t => t.setAttribute('aria-selected', String(t === tab)));
+      panels.forEach(p => {
+        p.hidden = p.getAttribute('data-code-panel') !== target;
+      });
+    });
+  });
+});
+
+// Project category filters
+const filterGroup = document.querySelector('[data-project-filters]');
+if (filterGroup) {
+  const buttons = filterGroup.querySelectorAll('[data-filter]');
+  const studies = document.querySelectorAll('.case-study[data-category]');
+  buttons.forEach(btn => {
+    btn.addEventListener('click', () => {
+      const filter = btn.getAttribute('data-filter');
+      buttons.forEach(b => {
+        const active = b === btn;
+        b.classList.toggle('is-active', active);
+        b.setAttribute('aria-pressed', String(active));
+      });
+      studies.forEach(study => {
+        const cats = (study.getAttribute('data-category') || '').split(/\s+/);
+        study.hidden = filter !== 'all' && !cats.includes(filter);
+      });
+    });
+  });
+}

@@ -594,3 +594,23 @@ h3 { font-size: clamp(1.35rem, 2vw, 2rem); }
 @media (prefers-reduced-motion: reduce) {
   .journey-avatar { display: none; }
 }
+
+/* Interactive code window tabs */
+.window-tabs { display: flex; align-items: center; gap: 6px; margin-left: auto; flex-wrap: wrap; }
+.window-tabs [data-code-tab] { background: transparent; border: 1px solid transparent; border-radius: 6px; color: var(--muted); font-family: "DM Mono", monospace; font-size: 0.78rem; padding: 3px 9px; cursor: pointer; transition: color .2s ease, border-color .2s ease, background .2s ease; }
+.window-tabs [data-code-tab]:hover { color: var(--ink); }
+.window-tabs [data-code-tab][aria-selected="true"] { color: var(--cyan); border-color: rgba(85, 214, 194, 0.35); background: rgba(85, 214, 194, 0.08); }
+
+/* Core stack strip */
+.stack-strip { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin-top: 36px; }
+.stack-group { padding: 16px 20px; border: 1px solid var(--line); border-radius: 16px; background: var(--night-soft); display: grid; gap: 4px; }
+.stack-group span { font-family: "DM Mono", monospace; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--cyan); }
+.stack-group strong { font-size: 0.92rem; font-weight: 600; color: var(--ink); }
+
+/* Clickable project index & category filters */
+.detail-aside ul a { display: flex; align-items: baseline; gap: 12px; text-decoration: none; color: inherit; transition: color .2s ease; }
+.detail-aside ul a:hover { color: var(--cyan); }
+.project-filters { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 28px; }
+.filter-pill { padding: 8px 16px; border: 1px solid var(--line); border-radius: 999px; background: transparent; color: var(--muted); font-size: 0.88rem; font-weight: 600; cursor: pointer; transition: color .2s ease, border-color .2s ease, background .2s ease; }
+.filter-pill:hover { color: var(--ink); border-color: rgba(243, 240, 232, 0.35); }
+.filter-pill.is-active { color: var(--night); background: var(--cyan); border-color: var(--cyan); }

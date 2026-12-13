@@ -45,21 +45,27 @@
         <h2>Ten ways of thinking.</h2>
         <p>Safety-focused AI, mission planning, machine-learning research, LLM infrastructure, computer vision, mobile experimentation, team development, interface design, systems analysis, and a personal product.</p>
         <ul>
-          <li><strong>01</strong><span>SCENAR</span></li>
-          <li><strong>02</strong><span>Mars Walk Guardian</span></li>
-          <li><strong>03</strong><span>GNN–RL routing</span></li>
-          <li><strong>04</strong><span>LLM gateway</span></li>
-          <li><strong>05</strong><span>SmartVision</span></li>
-          <li><strong>06</strong><span>MD3 methodology</span></li>
-          <li><strong>07</strong><span>MedReminder</span></li>
-          <li><strong>08</strong><span>KVA website</span></li>
-          <li><strong>09</strong><span>Retail system</span></li>
-          <li><strong>10</strong><span>Portfolio</span></li>
+          <li><a href="#scenar"><strong>01</strong><span>SCENAR</span></a></li>
+          <li><a href="#mars-walk-guardian"><strong>02</strong><span>Mars Walk Guardian</span></a></li>
+          <li><a href="#gnn-routing"><strong>03</strong><span>GNN–RL routing</span></a></li>
+          <li><a href="#llm-gateway"><strong>04</strong><span>LLM gateway</span></a></li>
+          <li><a href="#smartvision"><strong>05</strong><span>SmartVision</span></a></li>
+          <li><a href="#md3"><strong>06</strong><span>MD3 methodology</span></a></li>
+          <li><a href="#med-reminder"><strong>07</strong><span>MedReminder</span></a></li>
+          <li><a href="#kva"><strong>08</strong><span>KVA website</span></a></li>
+          <li><a href="#retail"><strong>09</strong><span>Retail system</span></a></li>
+          <li><a href="#portfolio"><strong>10</strong><span>Portfolio</span></a></li>
         </ul>
       </aside>
 
       <div>
-        <article class="case-study reveal" id="scenar">
+        <div class="project-filters" role="group" aria-label="Filter projects by category" data-project-filters>
+          <button type="button" class="filter-pill is-active" data-filter="all" aria-pressed="true">All (10)</button>
+          <button type="button" class="filter-pill" data-filter="ai" aria-pressed="false">AI &amp; ML</button>
+          <button type="button" class="filter-pill" data-filter="systems" aria-pressed="false">Systems &amp; Backend</button>
+          <button type="button" class="filter-pill" data-filter="mobile" aria-pressed="false">Mobile &amp; Web</button>
+        </div>
+        <article class="case-study reveal" id="scenar" data-category="ai mobile">
           <p class="project-type">01 · AppFusion Hackathon · Winner — Best Use of AI</p>
           <h2>SCENAR</h2>
           <p>I served as technical lead for a team-built Android emergency-reporting system that turns incomplete voice or text descriptions into structured incident reports. The person reporting the emergency reviews and corrects every field before a simulated handoff to responders.</p>
@@ -73,7 +79,7 @@
           <div class="text-links"><a href="https://github.com/Ibrahim2709-raaz/scenar" target="_blank" rel="noreferrer">View team repository ↗</a></div>
         </article>
 
-        <article class="case-study reveal" id="mars-walk-guardian">
+        <article class="case-study reveal" id="mars-walk-guardian" data-category="ai systems">
           <p class="project-type">02 · NASA Space Apps Challenge · Team project</p>
           <h2>Mars Walk Guardian</h2>
           <p>I led our team in creating a safety-first rover mission planner for the Mount Sharp region of Gale Crater. The system plans a traverse to a science-target candidate, explains route risk, and recalculates a safer return when simulated terrain or rover conditions deteriorate.</p>
@@ -88,7 +94,7 @@
           <div class="text-links"><a href="https://ibrahim2709-raaz.github.io/mars-walk-guardian/" target="_blank" rel="noreferrer">Launch live mission planner ↗</a><a href="https://github.com/Ibrahim2709-raaz/mars-walk-guardian" target="_blank" rel="noreferrer">View team repository ↗</a></div>
         </article>
 
-        <article class="case-study reveal" id="gnn-routing">
+        <article class="case-study reveal" id="gnn-routing" data-category="ai">
           <p class="project-type">03 · Machine-learning research</p>
           <h2>GNN–RL Self-Healing Disaster Routing</h2>
           <p>I authored the research with Jaspreet Kaur and co-produced the code for a self-healing routing framework designed to keep healthcare wireless sensor networks connected through disaster-induced node failures.</p>
@@ -103,7 +109,7 @@
           <div class="text-links"><a href="https://github.com/Ibrahim2709-raaz/gnn-rl-disaster-routing" target="_blank" rel="noreferrer">View reproducibility code ↗</a></div>
         </article>
 
-        <article class="case-study reveal" id="llm-gateway">
+        <article class="case-study reveal" id="llm-gateway" data-category="ai systems">
           <p class="project-type">04 · LLM infrastructure · Active development (v3)</p>
           <h2>Multi-Provider LLM Gateway</h2>
           <p>I’m building a governed multi-provider gateway that gives teams one OpenAI-compatible API for authentication, rate limits, budgets, caching, fallback routing, and observability—now evolving from its v0.1 baseline into evidence-driven routing (v2) and a full multi-tenant product layer (v3).</p>
@@ -117,7 +123,7 @@
           <div class="text-links"><a href="https://github.com/Ibrahim2709-raaz/llm-gateway" target="_blank" rel="noreferrer">View repository ↗</a></div>
         </article>
 
-        <article class="case-study reveal" id="smartvision">
+        <article class="case-study reveal" id="smartvision" data-category="ai">
           <p class="project-type">05 · Computer vision · In development</p>
           <h2>SmartVision Visual Assistant</h2>
           <p>I’m developing a real-time visual assistant that brings together OpenCV camera input, Hugging Face object detection, and offline speech to turn visual detections into spoken context.</p>
@@ -131,7 +137,7 @@
           <div class="text-links"><a href="https://github.com/Ibrahim2709-raaz/smartvision" target="_blank" rel="noreferrer">View public repository ↗</a></div>
         </article>
 
-        <article class="case-study reveal" id="md3">
+        <article class="case-study reveal" id="md3" data-category="mobile">
           <p class="project-type">06 · Android usability experiment</p>
           <h2>MD3 Touch Target Methodology</h2>
           <p>The repository credits me as the project’s original developer. I built the foundation for an Android experiment that studies how interface target size affects task speed and misclick frequency.</p>
@@ -161,7 +167,7 @@
           <div class="text-links"><a href="https://github.com/mrtonguelicker/MD3Methodology" target="_blank" rel="noreferrer">View team repository ↗</a><a href="../images/md3/md3-touch-target-poster.pdf" target="_blank" rel="noreferrer">Read research poster ↗</a></div>
         </article>
 
-        <article class="case-study reveal" id="med-reminder">
+        <article class="case-study reveal" id="med-reminder" data-category="mobile">
           <p class="project-type">07 · Collaborative Android development</p>
           <h2>MedReminder</h2>
           <p>A completed three-person Android term project for medication schedules, dose logging, refill tracking, alarms, and adherence history. My commits span product features, API integration, interface work, and team integration.</p>
@@ -175,7 +181,7 @@
           <div class="text-links"><a href="https://github.com/mrtonguelicker/MedReminder" target="_blank" rel="noreferrer">View team repository ↗</a></div>
         </article>
 
-        <article class="case-study reveal" id="kva">
+        <article class="case-study reveal" id="kva" data-category="mobile">
           <p class="project-type">08 · Front-end development</p>
           <h2>Kamloops Volleyball Association</h2>
           <p>A multi-page website concept for players and families who need a clear path to programs, club information, gallery content, and contact details.</p>

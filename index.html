@@ -73,9 +73,16 @@
         <div class="button-row"><a class="button button-primary" href="#work">Explore my work <span aria-hidden="true">↘</span></a><a class="button button-secondary" href="documents/Ibrahim-Salman-Resume.pdf" target="_blank" rel="noreferrer">Download résumé <span aria-hidden="true">↓</span></a><a class="button button-secondary" href="About/about.html">More about me</a></div>
         <ul class="hero-facts" aria-label="Evidence from featured work"><li><strong>96.0%</strong><span>route delivery</span></li><li><strong>Best AI</strong><span>AppFusion winner</span></li><li><strong>10</strong><span>featured projects</span></li></ul>
       </div>
-      <div class="code-window reveal" aria-label="Developer profile represented as code">
-        <div class="window-bar"><span></span><span></span><span></span><p>ibrahim.profile.js</p></div>
-        <pre><code><span class="code-key">const</span> ibrahim = {
+      <div class="code-window reveal" aria-label="Developer profile represented as code" data-code-window>
+        <div class="window-bar">
+          <span></span><span></span><span></span>
+          <div class="window-tabs" role="tablist" aria-label="Developer profile files">
+            <button type="button" role="tab" aria-selected="true" data-code-tab="profile">profile.js</button>
+            <button type="button" role="tab" aria-selected="false" data-code-tab="stack">stack.json</button>
+            <button type="button" role="tab" aria-selected="false" data-code-tab="highlights">highlights.log</button>
+          </div>
+        </div>
+        <pre data-code-panel="profile"><code><span class="code-key">const</span> ibrahim = {
   focus: [
     <span class="code-string">"resilient AI systems"</span>,
     <span class="code-string">"software research"</span>,
@@ -85,11 +92,29 @@
   creativePractice: [<span class="code-string">"piano"</span>, <span class="code-string">"poetry"</span>],
   principle: <span class="code-string">"make it useful, then memorable"</span>
 };</code></pre>
+        <pre data-code-panel="stack" hidden><code>{
+  <span class="code-string">"languages"</span>: [<span class="code-string">"Python"</span>, <span class="code-string">"TypeScript"</span>, <span class="code-string">"Java"</span>, <span class="code-string">"SQL"</span>],
+  <span class="code-string">"ai_ml"</span>: [<span class="code-string">"PyTorch"</span>, <span class="code-string">"OpenCV"</span>, <span class="code-string">"Hugging Face"</span>, <span class="code-string">"OpenAI API"</span>],
+  <span class="code-string">"backend"</span>: [<span class="code-string">"FastAPI"</span>, <span class="code-string">"PostgreSQL"</span>, <span class="code-string">"Redis"</span>, <span class="code-string">"Docker"</span>],
+  <span class="code-string">"frontend"</span>: [<span class="code-string">"React"</span>, <span class="code-string">"MapLibre"</span>, <span class="code-string">"HTML/CSS/JS"</span>]
+}</code></pre>
+        <pre data-code-panel="highlights" hidden><code>[2026-12] LLM Gateway v3: 80% checkpoint, 555 tests (90.2% cov)
+[2026-11] AppFusion Hackathon: Best Use of AI (SCENAR)
+[2026-11] NASA Space Apps: Mars Walk Guardian team lead
+[2026-09] GNN-RL Routing: 96.0% delivery (p = 0.0267)
+[2026-03] TRU URIC: MD3 touch-target research presenter</code></pre>
         <div class="code-caption"><span>01</span> Logic and imagination belong in the same room.</div>
       </div>
     </section>
 
     <section class="proof-strip" aria-label="What I bring"><p>ML research</p><span>◆</span><p>LLM systems design</p><span>◆</span><p>Reproducible experiments</p><span>◆</span><p>Responsive interfaces</p></section>
+
+    <section class="section-shell stack-strip reveal" aria-label="Core technical stack">
+      <div class="stack-group"><span>Languages</span><strong>Python · TypeScript · Java · SQL</strong></div>
+      <div class="stack-group"><span>AI &amp; ML</span><strong>PyTorch · OpenCV · Hugging Face · OpenAI API</strong></div>
+      <div class="stack-group"><span>Backend &amp; Infra</span><strong>FastAPI · PostgreSQL · Redis · Docker · Grafana</strong></div>
+      <div class="stack-group"><span>Mobile &amp; Web</span><strong>Android SDK · React · MapLibre · HTML/CSS/JS</strong></div>
+    </section>
 
     <section class="section-shell section-block" id="work">
       <div class="section-heading reveal">
@@ -242,7 +267,7 @@
       <div class="section-shell now-grid">
         <div class="reveal"><p class="eyebrow">Now</p><h2>Learning in public. Building with purpose.</h2></div>
         <div class="now-card reveal"><span>Winner · Best Use of AI</span><h3>AppFusion Hackathon</h3><p>Served as SCENAR’s technical lead, integrating safe AI extraction, validation, encrypted emergency profiles, and an experimental BLE rescue workflow.</p></div>
-        <div class="now-card reveal"><span>Completed</span><h3>LLM infrastructure</h3><p>Finished a provider-neutral gateway centered on routing, reliability, cost controls, and observable operations.</p></div>
+        <div class="now-card reveal"><span>Active · v3</span><h3>LLM infrastructure</h3><p>Building the v3 product layer—typed Python &amp; TypeScript SDKs, organization BYOK, customer portal, and operator control plane (555 passing tests).</p></div>
         <div class="now-card reveal"><span>Completed · Team lead</span><h3>NASA Space Apps Challenge</h3><p>Led the team behind Mars Walk Guardian, combining NASA-derived Mars terrain, weighted A* routing, and an emergency rover workflow.</p></div>
       </div>
     </section>
