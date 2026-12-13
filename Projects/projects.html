@@ -104,16 +104,17 @@
         </article>
 
         <article class="case-study reveal" id="llm-gateway">
-          <p class="project-type">04 · LLM infrastructure · Completed</p>
+          <p class="project-type">04 · LLM infrastructure · Active development (v3)</p>
           <h2>Multi-Provider LLM Gateway</h2>
-          <p>I built a provider-neutral gateway that gives applications one OpenAI-compatible interface while selecting language-model providers according to cost, latency, availability, and task complexity.</p>
-          <div class="case-meta"><div><span>Role</span><strong>Architect & developer</strong></div><div><span>Stack</span><strong>Python, FastAPI, PostgreSQL, Redis</strong></div><div><span>Status</span><strong>Completed · October 2026</strong></div></div>
+          <p>I’m building a governed multi-provider gateway that gives teams one OpenAI-compatible API for authentication, rate limits, budgets, caching, fallback routing, and observability—now evolving from its v0.1 baseline into evidence-driven routing (v2) and a full multi-tenant product layer (v3).</p>
+          <div class="case-meta"><div><span>Role</span><strong>Architect &amp; developer</strong></div><div><span>Stack</span><strong>Python, FastAPI, PostgreSQL, Redis, TypeScript</strong></div><div><span>Status</span><strong>Active · v3 at 80% (Dec 2026)</strong></div></div>
           <div class="case-notes">
-            <article><h3>System goal</h3><p>Separate application code from individual model vendors while keeping routing policy, access control, and operational limits in one service.</p></article>
-            <article><h3>Routing design</h3><p>Requests are evaluated against task complexity, provider health, latency, and cost, with automatic retries and fallback when the preferred route fails.</p></article>
-            <article><h3>Operational design</h3><p>The system design covers per-client permissions, Redis-backed rate limits and caching, token budgets, structured traces, Prometheus metrics, and Grafana dashboards.</p></article>
+            <article><h3>Intelligent routing</h3><p>Version 2 extends rule-based routing with deterministic task classification, reproducible model evaluations, and versioned policy activation—validated through shadow traffic, canary rollouts, and circuit breakers.</p></article>
+            <article><h3>Product &amp; SDK layer</h3><p>Version 3 adds organization accounts, a customer portal, an operator control plane, typed Python and TypeScript SDKs, SSE streaming, idempotency, structured output, tool routing, signed webhooks, and encrypted BYOK.</p></article>
+            <article><h3>Governance &amp; testing</h3><p>Includes an immutable provider-cost and allowance ledger, replay-safe settlement, Prometheus metrics, Grafana dashboards, and 555 passing tests (90.22% coverage) with strict typing and Docker full-stack smoke tests.</p></article>
           </div>
-          <p class="case-caveat">The project is complete, with a provider-neutral interface, policy-driven routing, retry and fallback behavior, and an operational design for reliable deployment.</p>
+          <p class="case-caveat">Version 1 is the stable baseline; Version 3 is in active development with customer charging and payments disabled until billing workflows and production deployment gates are complete.</p>
+          <div class="text-links"><a href="https://github.com/Ibrahim2709-raaz/llm-gateway" target="_blank" rel="noreferrer">View repository ↗</a></div>
         </article>
 
         <article class="case-study reveal" id="smartvision">
