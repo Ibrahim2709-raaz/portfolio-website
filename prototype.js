@@ -251,3 +251,20 @@ if (filterGroup) {
     });
   });
 }
+
+// Scroll-spy for Projects sidebar index
+const projectNavLinks = document.querySelectorAll('.detail-aside ul a[href^="#"]');
+const projectSections = document.querySelectorAll('.case-study[id]');
+if (projectNavLinks.length && projectSections.length && 'IntersectionObserver' in window) {
+  const spyObserver = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        const id = entry.target.getAttribute('id');
+        projectNavLinks.forEach(link => {
+          link.classList.toggle('is-active', link.getAttribute('href') === `#${id}`);
+        });
+      }
+    });
+  }, { rootMargin: '-25% 0px -60% 0px' });
+  projectSections.forEach(sec => spyObserver.observe(sec));
+}
